@@ -28,7 +28,7 @@ from backend.rag import (
 )
 from backend.files import create_generated_file, find_generated_file, list_generated_files
 
-logger = logging.getLogger("nextgen")
+logger = logging.getLogger("elysiumai")
 app = FastAPI(title="Elysium AI", docs_url=None, redoc_url=None)
 
 
